@@ -1,0 +1,7 @@
+        [functions]
+        external_node_modules = ['express'] # If using Express
+
+        [[redirects]]
+        from = "/api/*"
+        to = "/.netlify/functions/your-function-name/:splat"
+        status = 200
